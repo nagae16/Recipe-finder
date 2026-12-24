@@ -12,7 +12,7 @@ function App() {
     <div
       className="min-h-screen bg-cover bg-center bg-fixed"
       style={{
-        backgroundImage: "url('/background-image.png')"
+          backgroundImage: "url('/Recipe-finder/background-image.png')"
       }}
     >
       <Navbar />
